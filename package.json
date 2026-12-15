@@ -1,0 +1,16 @@
+{
+  "name": "lab3-test-doubles",
+  "version": "1.0.0",
+  "description": "Лабораторна робота №3: тестові дублі (Fake, Stub, Mock, Spy) для gauss_js з Sinon та Sinon-Chai",
+  "private": true,
+  "scripts": {
+    "test": "mocha"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "chai": "^4.5.0",
+    "mocha": "^10.8.2",
+    "sinon": "^17.0.1",
+    "sinon-chai": "^3.7.0"
+  }
+}
